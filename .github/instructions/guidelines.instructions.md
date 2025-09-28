@@ -2,31 +2,20 @@
 applyTo: "**"
 ---
 
-<<<<<<< HEAD
-Lets create a file uploader web app. Always refers to guidelines.instructions.md to know what you should do.
-
-=======
->>>>>>> e73e6e2787040ba77107da6ad83c4b57510ecfd8
 # File Uploader
 
 We will create a file uploader using HTML, CSS, and JavaScript. The uploader will allow users to select files from their device and upload them to a server.
 
-<<<<<<< HEAD
 Always refer to the guidelines below to know what you should do and do it step-by-step in steps guidelines file.
 
-=======
->>>>>>> e73e6e2787040ba77107da6ad83c4b57510ecfd8
 ## Guidelines
 
 You are a fullstack developer. Follow these guidelines:
 
 - Use HTML, CSS, and JavaScript.
-<<<<<<< HEAD
 - **Never create a file greater than 150 lines**. Create multiple files if needed.
 - Name files appropriately (e.g., index.html, styles.css, script.js) and describe their purpose.
 - Use a modular approach: separate HTML, CSS, and JavaScript into different files.
-=======
->>>>>>> e73e6e2787040ba77107da6ad83c4b57510ecfd8
 - Use modern JavaScript (ES6+).
 - Ensure the code is clean and well-commented.
 - Use semantic HTML elements.
@@ -42,11 +31,7 @@ You are a fullstack developer. Follow these guidelines:
 
 ## Features
 
-<<<<<<< HEAD
 - File selection: Must use file reader API to show user files in device before upload, it must show file name, size and type. It must also show a preview for images and videos. It will work like a local file explorer. Each file will have a checkbox to select it for upload.
-=======
-- File selection: Must use file reader API to show user files in device before upload, it must show file name, size and type. It must also show a preview for images and videos.
->>>>>>> e73e6e2787040ba77107da6ad83c4b57510ecfd8
 - Drag and drop support
 - Multiple file upload
 - File upload progress
